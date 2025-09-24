@@ -1,0 +1,45 @@
+# AI Stock Analysis Project Dependencies
+# This requirements.txt file contains all the necessary Python packages
+# to run the CrewAI-based stock analysis application.
+
+# Core CrewAI framework for multi-agent AI systems
+crewai
+
+# Yahoo Finance API for retrieving financial data
+yfinance
+
+# HTTP requests library
+requests
+
+# Environment variables management
+python-dotenv
+
+# LangChain ecosystem for language model operations
+langchain
+langchain-community
+langchain-openai
+
+# Document processing and HTML parsing
+unstructured[html]
+
+# Vector database for embeddings and similarity search
+faiss-cpu
+
+# SEC API for accessing SEC financial filings
+sec-api
+
+# OpenAI API client for GPT models
+openai
+
+# Note: The following are Python built-in modules and don't need to be installed:
+# - json (JSON handling)
+# - os (Operating system interface)
+# - textwrap (Text wrapping utilities)
+
+# Optional: If you want to pin specific versions for reproducibility,
+# you can add version constraints like:
+# crewai>=0.40.0
+# yfinance>=0.2.0
+# requests>=2.25.0
+# python-dotenv>=0.19.0
+# langchain>=0.1.0
